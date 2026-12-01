@@ -4,7 +4,7 @@ Step 00은 RAG 기능을 구현하는 장이 아니라 **이후 실습을 시작
 
 수업 중간에 Python 버전, 패키지 설치, API Key, Ollama 실행 문제로 흐름이 끊기지 않도록 필요한 환경을 먼저 준비하고 확인합니다.
 
-- 교재: [00. 개발환경·API Key 준비 | LangChain RAG 실습환경 만들기](https://app.notion.com/p/3de91bd5a9ac8171bf44dd42fb7ad357)
+- 교재: [00. 개발환경·API Key 준비 | LangChain RAG 실습환경 만들기](https://app.notion.com/p/bea91bd5a9ac8302866a8144489621e2)
 - `practice/`: 수강생이 TODO를 직접 완성하는 연습용
 - `complete/`: 교재 기준 완성 코드
 

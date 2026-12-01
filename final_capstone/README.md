@@ -1,6 +1,6 @@
 # Step 14. 종합실습
 
-교재: [14. 종합실습 | RAG Pipeline 설계·개발·평가](https://app.notion.com/p/3e391bd5a9ac81009f9dd93ed6f78b1f)
+교재: [14. 종합실습 | RAG Pipeline 설계·개발·평가](https://app.notion.com/p/fe291bd5a9ac8347807d81544c2ecc96)
 
 ## 실습 폴더
 
@@ -66,4 +66,4 @@ uv run --locked python src/capstone_compare.py
 - 개선되지 않은 결과가 있다면 원인이나 한계를 기록합니다.
 - `results/design.md`와 `results/evaluation.md`를 완성합니다.
 
-상세 진행 일정과 제출 기준은 Notion 교재의 14장을 확인합니다. Wrap-up Quiz는 수업 중 별도 Google Form으로 안내합니다.
+종합실습의 상세 절차는 교재 14장을 참고합니다.

@@ -1,6 +1,6 @@
 # 부록. RAG 실습에서 자주 발생하는 오류와 해결 방법
 
-교재: [부록 원문](https://app.notion.com/p/3de91bd5a9ac81b0a7f6d1a437da0373)
+교재: [부록 원문](https://app.notion.com/p/f7991bd5a9ac8213a18981b16920a963)
 
 각 Step의 `practice/` 또는 `complete/` 폴더에서 실행하는 현재 저장소 구조를 기준으로 정리했습니다.
 
@@ -261,4 +261,4 @@ ModuleNotFoundError: ...
 단순히 "안 됩니다"라고 전달하는 것보다 재현 가능한 정보를 함께 주는 것이 좋습니다.
 ---
 **오류를 해결한 뒤에는 해당 장의 코드를 처음부터 다시 실행하여 중간 출력과 최종 결과를 함께 확인하세요.**
-[첫 화면으로 돌아가기](https://app.notion.com/p/3de91bd5a9ac81219435d1f41cc050df)
+[첫 화면으로 돌아가기](https://app.notion.com/p/42991bd5a9ac80db93e5fcb6e1c81cf5)

@@ -2,7 +2,7 @@
 
 rag_core.py와 LCEL을 사용해 전체 RAG Pipeline을 하나로 연결합니다.
 
-- 교재: [해당 장 바로가기](https://app.notion.com/p/3de91bd5a9ac819394e4de18a8f2c65f)
+- 교재: [해당 장 바로가기](https://app.notion.com/p/e0a91bd5a9ac82c1a6d38122c5106a4b)
 - `practice/`: 현재 Step을 직접 완성하는 연습용
 - `complete/`: 교재 기준 완성 코드
 

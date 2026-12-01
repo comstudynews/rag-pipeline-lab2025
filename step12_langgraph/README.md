@@ -2,7 +2,7 @@
 
 State, Node, Edge, Conditional Edge로 RAG Workflow의 흐름 제어를 이해합니다.
 
-- 교재: [해당 장 바로가기](https://app.notion.com/p/3de91bd5a9ac816bae30f3eb793623f3)
+- 교재: [해당 장 바로가기](https://app.notion.com/p/f2c91bd5a9ac83349cdb81ecdd53cd38)
 - `practice/`: 현재 Step을 직접 완성하는 연습용
 - `complete/`: 교재 기준 완성 코드
 

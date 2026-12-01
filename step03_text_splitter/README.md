@@ -2,7 +2,7 @@
 
 문서를 검색하기 좋은 Chunk로 나누고 chunk_size와 overlap을 비교합니다.
 
-- 교재: [해당 장 바로가기](https://app.notion.com/p/3de91bd5a9ac818e9ebac91c98427c50)
+- 교재: [해당 장 바로가기](https://app.notion.com/p/82891bd5a9ac8335a259817b2101fbe9)
 - `practice/`: 현재 Step을 직접 완성하는 연습용
 - `complete/`: 교재 기준 완성 코드
 

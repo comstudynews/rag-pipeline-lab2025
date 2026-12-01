@@ -2,7 +2,7 @@
 
 Hit Rate, MRR, Groundedness로 검색과 생성 품질을 분리해 확인합니다.
 
-- 교재: [해당 장 바로가기](https://app.notion.com/p/3de91bd5a9ac81708276f90e67a4f588)
+- 교재: [해당 장 바로가기](https://app.notion.com/p/83291bd5a9ac8340be6581109130c1e4)
 - `practice/`: 현재 Step을 직접 완성하는 연습용
 - `complete/`: 교재 기준 완성 코드
 

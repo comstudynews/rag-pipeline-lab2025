@@ -2,7 +2,7 @@
 
 TXT를 LangChain Document로 읽고, 선택 실습으로 PDF Loader를 확인합니다.
 
-- 교재: [해당 장 바로가기](https://app.notion.com/p/3de91bd5a9ac81c384d1dba9d557789f)
+- 교재: [해당 장 바로가기](https://app.notion.com/p/54191bd5a9ac83e49ef00176bfe6c6a9)
 - `practice/`: 현재 Step을 직접 완성하는 연습용
 - `complete/`: 교재 기준 완성 코드
 

@@ -2,7 +2,7 @@
 
 Embedding과 원문·metadata를 FAISS에 저장하고 유사 문서를 검색합니다.
 
-- 교재: [해당 장 바로가기](https://app.notion.com/p/3de91bd5a9ac8129bcc6ecc98c29744a)
+- 교재: [해당 장 바로가기](https://app.notion.com/p/04c91bd5a9ac825fb3118165c6a2be1a)
 - `practice/`: 현재 Step을 직접 완성하는 연습용
 - `complete/`: 교재 기준 완성 코드
 

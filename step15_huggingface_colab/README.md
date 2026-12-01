@@ -1,6 +1,6 @@
 # Step 15. [보충실습] Korean RAG Pipeline with LangChain + Hugging Face
 
-교재: [15. Korean RAG Pipeline with LangChain + Hugging Face](https://app.notion.com/p/3e591bd5a9ac81468a92d49eccd25726)
+교재: [15. Korean RAG Pipeline with LangChain + Hugging Face](https://app.notion.com/p/53b91bd5a9ac83afb3e5816a165b7e48)
 
 이 장은 00~14장 누적 프로젝트와 별도로 **Google Colab에서 실행하는 선택형 보충실습**입니다.
 

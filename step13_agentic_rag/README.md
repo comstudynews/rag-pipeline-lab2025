@@ -2,7 +2,7 @@
 
 Retrieve → Grade → Rewrite → Retry/Fallback 흐름과 종료 조건을 구현합니다.
 
-- 교재: [해당 장 바로가기](https://app.notion.com/p/3de91bd5a9ac816d83b4fab40da712a1)
+- 교재: [해당 장 바로가기](https://app.notion.com/p/63b91bd5a9ac8208b72201044e84f4e8)
 - `practice/`: 현재 Step을 직접 완성하는 연습용
 - `complete/`: 교재 기준 완성 코드
 

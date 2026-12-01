@@ -2,7 +2,7 @@
 
 검색된 문서를 Context로 구성해 근거 기반 답변을 생성합니다.
 
-- 교재: [해당 장 바로가기](https://app.notion.com/p/3de91bd5a9ac81a599cdf30d58c10b08)
+- 교재: [해당 장 바로가기](https://app.notion.com/p/e5991bd5a9ac8374b4dc812fbb87bf18)
 - `practice/`: 현재 Step을 직접 완성하는 연습용
 - `complete/`: 교재 기준 완성 코드
 

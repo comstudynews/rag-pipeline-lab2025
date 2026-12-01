@@ -2,7 +2,7 @@
 
 LangChain 기반 RAG Pipeline을 **00장 → 14장 순서로 누적 학습**하고, **15장 보충실습과 오류 해결 부록**까지 제공하는 수업용 저장소입니다.
 
-- 교재: [RAG Pipeline 설계 및 구축 — Step by Step Cookbook](https://app.notion.com/p/3de91bd5a9ac81219435d1f41cc050df)
+- 교재: [RAG Pipeline 설계 및 구축 — Step by Step Cookbook](https://app.notion.com/p/42991bd5a9ac80db93e5fcb6e1c81cf5)
 - Main Path: **OpenAI + FAISS**
 - 선택 학습: **Upstage · Chroma · Pinecone · LangSmith · Ollama**
 - 기본 환경: **Python 3.11 + uv + VS Code**
